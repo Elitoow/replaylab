@@ -1,0 +1,38 @@
+{
+  "version": "ReplayLab demo/1.0",
+  "status": "passed",
+  "tests": [
+    {
+      "id": "input-contract",
+      "status": "passed",
+      "duration_s": 0.14,
+      "exit_code": 0,
+      "output_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "stdout": "Synthetic fixture: input contract accepted."
+    },
+    {
+      "id": "vehicle-step",
+      "status": "passed",
+      "duration_s": 0.42,
+      "exit_code": 0,
+      "output_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "stdout": "Synthetic fixture: deterministic step result."
+    },
+    {
+      "id": "hud-layout",
+      "status": "passed",
+      "duration_s": 0.31,
+      "exit_code": 0,
+      "output_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "stdout": "Synthetic fixture: layout snapshot matched."
+    },
+    {
+      "id": "save-roundtrip",
+      "status": "passed",
+      "duration_s": 0.08,
+      "exit_code": 0,
+      "output_sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "stdout": "Synthetic fixture: save round-trip completed."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "profile": "ReplayLab synthetic browser contract",
+  "synthetic": true,
+  "tools": [
+    {"id":"stable-case","status":"passed","duration_s":0.25,"exit_code":0,"stdout":"baseline stable"},
+    {"id":"regression-case","status":"passed","duration_s":0.4,"exit_code":0,"stdout":"baseline passed"},
+    {"id":"removed-case","status":"passed","duration_s":0.1,"exit_code":0},
+    {"id":"status-changed-case","status":"timeout","duration_s":5,"exit_code":null},
+    {"id":"formula-case","status":"passed","duration_s":0.005,"exit_code":0,"stdout":"safe"},
+    {"id":"html-case","status":"passed","duration_s":0.01,"exit_code":0,"stdout":"safe"}
+  ]
+}

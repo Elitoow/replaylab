@@ -1,0 +1,98 @@
+{
+  "version": "0.1.0-experimental",
+  "profile": "current",
+  "scope": "synthetic",
+  "integration_validated": false,
+  "local_real_requested": false,
+  "status": "attention",
+  "cases": [
+    {
+      "id": "demo-stable",
+      "status": "passed",
+      "duration_s": 0.029083,
+      "exit_code": 0,
+      "scope": "synthetic",
+      "stdout": "synthetic check passed\r\n",
+      "stderr": "",
+      "output_truncated": false,
+      "output_sha256": "7aaf973966907c7d3b4f31e1547b802876bde122a7fc63b082f8a01fa8ab853d"
+    },
+    {
+      "id": "demo-controlled-failure",
+      "status": "failed",
+      "duration_s": 0.029642,
+      "exit_code": 3,
+      "scope": "synthetic",
+      "stdout": "",
+      "stderr": "synthetic controlled failure\r\n",
+      "output_truncated": false,
+      "output_sha256": "54c441016a45ade4c2a5ae8e3c124f1cf52fc125108c3611d9a99adbda5904d6"
+    },
+    {
+      "id": "demo-regression",
+      "status": "failed",
+      "duration_s": 0.028451,
+      "exit_code": 3,
+      "scope": "synthetic",
+      "stdout": "",
+      "stderr": "synthetic controlled failure\r\n",
+      "output_truncated": false,
+      "output_sha256": "54c441016a45ade4c2a5ae8e3c124f1cf52fc125108c3611d9a99adbda5904d6"
+    },
+    {
+      "id": "demo-improvement",
+      "status": "passed",
+      "duration_s": 0.029375,
+      "exit_code": 0,
+      "scope": "synthetic",
+      "stdout": "synthetic check passed\r\n",
+      "stderr": "",
+      "output_truncated": false,
+      "output_sha256": "7aaf973966907c7d3b4f31e1547b802876bde122a7fc63b082f8a01fa8ab853d"
+    },
+    {
+      "id": "demo-slow",
+      "status": "passed",
+      "duration_s": 0.531173,
+      "exit_code": 0,
+      "scope": "synthetic",
+      "stdout": "synthetic variable-duration case\r\n",
+      "stderr": "",
+      "output_truncated": false,
+      "output_sha256": "41f43ea1055526118a0be3fbacba0ce80e3cdeb1f4a1c9e95b809d9ba40892a4"
+    },
+    {
+      "id": "demo-timeout",
+      "status": "timeout",
+      "duration_s": 0.763606,
+      "exit_code": null,
+      "scope": "synthetic",
+      "stdout": "",
+      "stderr": "",
+      "output_truncated": false,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "demo-added",
+      "status": "passed",
+      "duration_s": 0.040128,
+      "exit_code": 0,
+      "scope": "synthetic",
+      "stdout": "synthetic check passed\r\n",
+      "stderr": "",
+      "output_truncated": false,
+      "output_sha256": "7aaf973966907c7d3b4f31e1547b802876bde122a7fc63b082f8a01fa8ab853d"
+    },
+    {
+      "id": "demo-output",
+      "status": "passed",
+      "duration_s": 0.036473,
+      "exit_code": 0,
+      "scope": "synthetic",
+      "stdout": "synthetic output xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\n",
+      "stderr": "",
+      "output_truncated": false,
+      "output_sha256": "a504cc1251606dac150633cb4266067881d2b2b4975b22ba71aef54a8d639472"
+    }
+  ]
+}

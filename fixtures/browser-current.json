@@ -1,0 +1,14 @@
+{
+  "version": "synthetic-browser-contract/1",
+  "synthetic": true,
+  "cases": [
+    {"id":"stable-case","status":"passed","duration_s":0.3,"exit_code":0,"stdout":"current stable"},
+    {"id":"regression-case","status":"failed","duration_s":0.8,"exit_code":1,"stdout":"<img src=x onerror=window.__replayLabXss=1>","stderr":"controlled synthetic failure"},
+    {"id":"status-changed-case","status":"failed","duration_s":0.3,"exit_code":1},
+    {"id":"added-case","status":"passed","duration_s":0.05,"exit_code":0},
+    {"id":"formula-case","status":"passed","duration_s":1.25,"exit_code":0,"stdout":"+SUM(1,2)"},
+    {"id":"+SUM(1,2)","status":"passed","duration_s":0.02,"exit_code":0},
+    {"id":"html-case","status":"passed","duration_s":0.01,"exit_code":0,"stdout":"<svg onload=alert(1)>"},
+    {"id":"=HYPERLINK(\"https://evil.invalid\")","status":"passed","duration_s":2,"exit_code":0}
+  ]
+}

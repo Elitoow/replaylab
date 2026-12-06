@@ -1,0 +1,200 @@
+{
+  "version": "0.1.0-experimental",
+  "scope": "synthetic",
+  "integration_validated": false,
+  "local_real_requested": false,
+  "summary": {
+    "regressions": 2,
+    "improvements": 1,
+    "added": 1,
+    "removed": 1,
+    "duration_changes": 1,
+    "status_changes": 0,
+    "output_changes": 0,
+    "unchanged": 3
+  },
+  "results": [
+    {
+      "id": "demo-added",
+      "change": "added",
+      "baseline": null,
+      "current": {
+        "id": "demo-added",
+        "status": "passed",
+        "duration_s": 0.040128,
+        "exit_code": 0,
+        "stdout": "synthetic check passed\r\n",
+        "stderr": "",
+        "output_sha256": "7aaf973966907c7d3b4f31e1547b802876bde122a7fc63b082f8a01fa8ab853d"
+      }
+    },
+    {
+      "id": "demo-controlled-failure",
+      "change": "unchanged",
+      "baseline": {
+        "id": "demo-controlled-failure",
+        "status": "failed",
+        "duration_s": 0.03002,
+        "exit_code": 3,
+        "stdout": "",
+        "stderr": "synthetic controlled failure\r\n",
+        "output_sha256": "54c441016a45ade4c2a5ae8e3c124f1cf52fc125108c3611d9a99adbda5904d6"
+      },
+      "current": {
+        "id": "demo-controlled-failure",
+        "status": "failed",
+        "duration_s": 0.029642,
+        "exit_code": 3,
+        "stdout": "",
+        "stderr": "synthetic controlled failure\r\n",
+        "output_sha256": "54c441016a45ade4c2a5ae8e3c124f1cf52fc125108c3611d9a99adbda5904d6"
+      }
+    },
+    {
+      "id": "demo-improvement",
+      "change": "improved",
+      "baseline": {
+        "id": "demo-improvement",
+        "status": "failed",
+        "duration_s": 0.030188,
+        "exit_code": 3,
+        "stdout": "",
+        "stderr": "synthetic controlled failure\r\n",
+        "output_sha256": "54c441016a45ade4c2a5ae8e3c124f1cf52fc125108c3611d9a99adbda5904d6"
+      },
+      "current": {
+        "id": "demo-improvement",
+        "status": "passed",
+        "duration_s": 0.029375,
+        "exit_code": 0,
+        "stdout": "synthetic check passed\r\n",
+        "stderr": "",
+        "output_sha256": "7aaf973966907c7d3b4f31e1547b802876bde122a7fc63b082f8a01fa8ab853d"
+      }
+    },
+    {
+      "id": "demo-output",
+      "change": "unchanged",
+      "baseline": {
+        "id": "demo-output",
+        "status": "passed",
+        "duration_s": 0.035937,
+        "exit_code": 0,
+        "stdout": "synthetic output xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\n",
+        "stderr": "",
+        "output_sha256": "a504cc1251606dac150633cb4266067881d2b2b4975b22ba71aef54a8d639472"
+      },
+      "current": {
+        "id": "demo-output",
+        "status": "passed",
+        "duration_s": 0.036473,
+        "exit_code": 0,
+        "stdout": "synthetic output xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\r\n",
+        "stderr": "",
+        "output_sha256": "a504cc1251606dac150633cb4266067881d2b2b4975b22ba71aef54a8d639472"
+      }
+    },
+    {
+      "id": "demo-regression",
+      "change": "regression",
+      "baseline": {
+        "id": "demo-regression",
+        "status": "passed",
+        "duration_s": 0.030201,
+        "exit_code": 0,
+        "stdout": "synthetic check passed\r\n",
+        "stderr": "",
+        "output_sha256": "7aaf973966907c7d3b4f31e1547b802876bde122a7fc63b082f8a01fa8ab853d"
+      },
+      "current": {
+        "id": "demo-regression",
+        "status": "failed",
+        "duration_s": 0.028451,
+        "exit_code": 3,
+        "stdout": "",
+        "stderr": "synthetic controlled failure\r\n",
+        "output_sha256": "54c441016a45ade4c2a5ae8e3c124f1cf52fc125108c3611d9a99adbda5904d6"
+      }
+    },
+    {
+      "id": "demo-removed",
+      "change": "removed",
+      "baseline": {
+        "id": "demo-removed",
+        "status": "passed",
+        "duration_s": 0.031747,
+        "exit_code": 0,
+        "stdout": "synthetic check passed\r\n",
+        "stderr": "",
+        "output_sha256": "7aaf973966907c7d3b4f31e1547b802876bde122a7fc63b082f8a01fa8ab853d"
+      },
+      "current": null
+    },
+    {
+      "id": "demo-slow",
+      "change": "duration_changed",
+      "baseline": {
+        "id": "demo-slow",
+        "status": "passed",
+        "duration_s": 0.04769,
+        "exit_code": 0,
+        "stdout": "synthetic variable-duration case\r\n",
+        "stderr": "",
+        "output_sha256": "41f43ea1055526118a0be3fbacba0ce80e3cdeb1f4a1c9e95b809d9ba40892a4"
+      },
+      "current": {
+        "id": "demo-slow",
+        "status": "passed",
+        "duration_s": 0.531173,
+        "exit_code": 0,
+        "stdout": "synthetic variable-duration case\r\n",
+        "stderr": "",
+        "output_sha256": "41f43ea1055526118a0be3fbacba0ce80e3cdeb1f4a1c9e95b809d9ba40892a4"
+      }
+    },
+    {
+      "id": "demo-stable",
+      "change": "unchanged",
+      "baseline": {
+        "id": "demo-stable",
+        "status": "passed",
+        "duration_s": 0.034384,
+        "exit_code": 0,
+        "stdout": "synthetic check passed\r\n",
+        "stderr": "",
+        "output_sha256": "7aaf973966907c7d3b4f31e1547b802876bde122a7fc63b082f8a01fa8ab853d"
+      },
+      "current": {
+        "id": "demo-stable",
+        "status": "passed",
+        "duration_s": 0.029083,
+        "exit_code": 0,
+        "stdout": "synthetic check passed\r\n",
+        "stderr": "",
+        "output_sha256": "7aaf973966907c7d3b4f31e1547b802876bde122a7fc63b082f8a01fa8ab853d"
+      }
+    },
+    {
+      "id": "demo-timeout",
+      "change": "regression",
+      "baseline": {
+        "id": "demo-timeout",
+        "status": "passed",
+        "duration_s": 0.0309,
+        "exit_code": 0,
+        "stdout": "synthetic check passed\r\n",
+        "stderr": "",
+        "output_sha256": "7aaf973966907c7d3b4f31e1547b802876bde122a7fc63b082f8a01fa8ab853d"
+      },
+      "current": {
+        "id": "demo-timeout",
+        "status": "timeout",
+        "duration_s": 0.763606,
+        "exit_code": null,
+        "stdout": "",
+        "stderr": "",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ]
+}
