@@ -64,3 +64,10 @@ O ReplayLab foi desenvolvido sob direção do proprietário, com assistência de
 O proprietário autorizou MIT para o código próprio do ReplayLab e os recursos sintéticos deste candidato. O arquivo `LICENSE` aplica essa licença ao material autorizado. Playwright e playwright-core são dependências apenas de desenvolvimento, licenciadas sob Apache-2.0; consulte [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). A aplicação não incorpora bibliotecas de terceiros em runtime, recursos remotos, telemetria ou serviços externos de dados.
 
 As demonstrações da CLI são testes computacionais. Elas não comprovam correção em projetos reais, precisão de engenharia ou `integration_validated` para as suítes históricas.
+
+## Histórico do projeto
+
+- **Publicação:** repositório criado em 2026-12-06.
+- **Linha de origem:** As datas originais de desenvolvimento não foram verificadas; a data de criação do repositório é a única data verificada.
+- **Último push verificado:** 2026-12-16. Estado: v0.1.0-experimental.
+- **Desenvolvimento e uso de IA:** A maior parte do código foi gerada com assistentes de IA (incluindo Codex, ChatGPT e Claude) sob a direção do autor; algumas partes foram escritas pelo autor. Não se reivindica autoria linha a linha. Contribuição do autor: requisitos, direção técnica, conhecimento do domínio, testes, avaliação de qualidade, integração e decisões.

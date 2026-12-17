@@ -64,3 +64,10 @@ ReplayLab was developed under the owner's direction with AI assistance. The inde
 The owner authorized MIT for the original ReplayLab code and synthetic resources in this candidate. The included `LICENSE` applies to that authorized project material. Playwright and playwright-core are development-only dependencies under Apache-2.0; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). No third-party runtime library, remote asset, telemetry, or external data service is bundled.
 
 The CLI demonstrations are computational tests only. They do not establish real-project correctness, engineering accuracy, or `integration_validated` for historical suites.
+
+## Project History
+
+- **Public release:** repository created 2026-12-06.
+- **Lineage:** Original development dates are not verified; the repository creation date is the only verified date.
+- **Last verified push:** 2026-12-16. Status: v0.1.0-experimental.
+- **Development and AI assistance:** Most code was generated with AI coding assistants (including Codex, ChatGPT and Claude) under the owner's direction; some parts were written by the owner. Line-by-line authorship is not claimed. Owner's contribution: requirements, technical direction, domain knowledge, testing, quality evaluation, integration and decisions.
